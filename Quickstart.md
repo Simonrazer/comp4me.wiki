@@ -64,3 +64,11 @@ You can append those definitions in your comp.toml file, note that they of cours
 * `HEADER = [".hpp", ".x...]`
 * `C = [".xx", ".x...]`
 * `CPP = [".xx", ".x...]`
+
+## Advanced Usage
+There are some definitions available in comp.toml that don't fit into the categories above, so here they are:
+* `AS_LIB = ["path/to/srcs", ..]`
+All Source-files placed in one of the folders (or subfolders) named in AS_LIB will be archived into one Library. Meaning, each entry will generate a Library. They will be automatically linked with the executable. It is generated in `build/projectname/lib`.
+
+* `EXCLUDE_SRC = ["path/to/srcs", ..]`
+Works the same as EXLCUDES, but doesn't exclude Header-files, so only Source-files will be ignored.
