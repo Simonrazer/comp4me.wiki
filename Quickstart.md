@@ -12,6 +12,8 @@ Enough limitations, here's how you use it:
 
 To install it, create a symbolic link in your System's path folder (for example `/bin`) to `comp4me.py`. Then you can use this tool anywhere you like. You create symbolic links with the terminal placed in `/bin` using `sudo ln -s *path/to/comp4me.py*`.
 
+You'll need two python libraries, you can install them via: `pip install toml` `pip install argparser`.
+
 To run it, just call `comp4me.py` in your terminal, set in the root of your project. By default, all Source-files are going to be used, and a single executable created. All existing precompiled files (.o, .a, .so, .obj) will be linked as well. Include-Paths will be generated automatically, if there is ambiguity which file should be used the user will be asked to choose.
 
 To change it's behaviour, you can set definitions in a `comp.toml` file placed at the root of your project.
